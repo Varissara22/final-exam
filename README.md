@@ -46,4 +46,4 @@ The `DeliveryOrder` class supports the following operations which work under Cus
 ---
 
 ##  How to Use
-Press run `main.py` file.
+Running it in `main.py` file.
